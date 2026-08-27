@@ -17,7 +17,7 @@
 链接：https://pan.quark.cn/s/c3de5a54c4de
 提取码：mg6e
 ```
-解压后将datasets/目录放在data/目录下
+解压后将datasets/目录放在data/目录下，
 在pytorch三件套环境的基础上，还需要安装jieba、matplotlib、Pillow。分别用于分词、绘图、图片读取。
 
 ### 数据集介绍
